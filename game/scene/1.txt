@@ -1,0 +1,3 @@
+
+intro:再见了，西柏坡。|在这里，我们走过的不是普通的山路，而是新中国走来时坚定的“赶考之路”。 -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+end;

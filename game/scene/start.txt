@@ -1,0 +1,10 @@
+; 初始场景，以及特效演示
+intro:你好|欢迎参与西柏坡之行|现在跟随我们一起来了解这个革命圣地 -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+changeBg:西柏坡通用/背景.jpg -unlockname=通用 -next;
+changeFigure:导游/ca6f2b9b7d14f9897acec72e2a01f123.png -left -id=1 -next;
+:我是本次旅行的虚拟导游，同学请跟紧我马上开始旅行;
+setTextbox:hide;
+changeFigure:选择立绘文件 -id=1;
+changeFigure: -next;
+choose:开启西柏坡之旅:开启西柏坡之旅.txt;
+changeScene:开启西柏坡之旅.txt;

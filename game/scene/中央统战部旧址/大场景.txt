@@ -1,0 +1,5 @@
+
+changeBg:统战4/DSC_0222.JPG -unlockname=11;
+:这里是是中共中央统一战线工作部的诞生地。民主人士在此进行活动;
+setTextbox:hide;
+choose:返回:开启西柏坡之旅.txt;

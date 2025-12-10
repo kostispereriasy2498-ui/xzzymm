@@ -1,0 +1,11 @@
+
+changeBg:西柏坡纪念馆1/53b4f93315362bc011b8affa32d3fc14.jpg;
+changeFigure:导游/ca6f2b9b7d14f9897acec72e2a01f123.png;
+导游:欢迎来到西柏坡纪念馆！ -fontSize=large;
+changeFigure:none;
+changeFigure:导游/ca6f2b9b7d14f9897acec72e2a01f123.png -left;
+导游:纪念馆内藏品丰富，2000多件革命文物带你穿越回那段峥嵘岁月，系统展现中共中央和领袖们的革命实践活动。每一件展品都诉说着不朽的故事。;
+导游:现在让我们深入了解吧！;
+changeFigure:none;
+setTextbox:hide;
+changeScene:西柏坡纪念馆/内部.txt;

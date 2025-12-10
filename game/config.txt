@@ -1,0 +1,6 @@
+Game_name:新的游戏;
+Game_key:9830ddd59a9f06;
+Title_img:西柏坡通用/背景.jpg;
+Title_bgm:s_Title.mp3;
+Textbox_theme:imss;
+Game_Logo:西柏坡通用/背景.jpg;

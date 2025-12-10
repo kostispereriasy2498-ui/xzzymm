@@ -1,0 +1,4 @@
+
+:回答正确;
+setTextbox:hide;
+choose:下一地点:开启西柏坡之旅.txt;
